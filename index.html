@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Oryxen Studios — SaaS products, websites, SEO, digital marketing, video shoots and social media for cafes, real estate, jewellery, diamond merchants and ambitious brands.">
+<title>Oryxen Studios — We Build Brands the World Can't Scroll Past</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070B14'/%3E%3Cpath d='M18 50C24 34 30 18 44 10c-4 12-10 24-18 34' stroke='%23C9A86A' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='30' cy='38' r='4' fill='%237C6CFF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="top">
+  <a class="logo" href="#top" aria-label="Oryxen Studios home">
+    <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M18 50C24 34 30 18 44 10c-4 12-10 24-18 34" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="30" cy="38" r="4" fill="#7C6CFF"/></svg></span>
+    <span><strong>ORYXEN</strong><small>STUDIOS</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu <span aria-hidden="true">☰</span></button>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="#industries">Industries</a><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#estimator">Estimator</a><a href="#faq">FAQ</a>
+    <a class="btn btn-gold nav-cta" href="#brief">Start a project</a>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow glow-a" aria-hidden="true"></div><div class="hero-glow glow-b" aria-hidden="true"></div>
+    <p class="hero-badge"><span class="dot"></span> Booking new projects for 2026</p>
+    <h1>We build brands<br>the world <em>can't scroll</em><br>past.</h1>
+    <p class="hero-sub">Oryxen Studios is your end-to-end growth partner — <strong>SaaS products, stunning websites, SEO, digital marketing, video &amp; social media</strong> — crafted for cafes, real estate, jewellers, diamond merchants and ambitious businesses everywhere.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold btn-lg" href="#brief">Start your project</a>
+      <a class="btn btn-ghost btn-lg" href="#industries">Explore industries ↓</a>
+    </div>
+    <p class="hero-word" aria-live="polite">Now crafting: <span id="rotWord">CAFÉ WEBSITES</span></p>
+    <div class="hero-stats" role="list">
+      <div role="listitem"><strong data-count="120">0</strong><span>+ brands launched</span></div>
+      <div role="listitem"><strong data-count="18">0</strong><span>industries served</span></div>
+      <div role="listitem"><strong><span data-count="94">0</span>%</strong><span>clients who return</span></div>
+      <div role="listitem"><strong>7 days</strong><span>first concept in</span></div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="section" id="industries">
+    <div class="wrap">
+      <p class="eyebrow">Who we supercharge</p>
+      <h2>One studio. <em>Every industry</em> you run.</h2>
+      <p class="lead">Pick your world — see exactly what we'd build for you, what it includes, and the result it drives.</p>
+      <div class="industry-tabs" role="tablist" aria-label="Industries" id="indTabs"></div>
+      <article class="industry-panel" id="indPanel" role="tabpanel">
+        <div class="ind-copy">
+          <h3 id="indTitle"></h3><p id="indResult"></p>
+          <ul id="indList"></ul>
+          <div class="ind-actions"><a class="btn btn-gold" href="#brief" id="indCta">Build my site</a><span id="indPrice" class="ind-price"></span></div>
+        </div>
+        <figure><img id="indImg" alt="" loading="lazy"><figcaption id="indCap"></figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section tint" id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>Everything your brand needs to <em>win online</em></h2>
+      <p class="lead">No juggling freelancers. One senior team designs, builds, shoots, posts and grows — so everything looks like one brand, because it is one.</p>
+      <div class="service-grid" id="serviceGrid"></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <p class="eyebrow">How we work</p><h2>From idea to <em>everywhere</em>, in four moves</h2>
+      <ol class="process">
+        <li><span>01</span><h3>Discover</h3><p>A free 30-minute call. We learn your customers, competitors and goals — then send a fixed proposal within 48 hours.</p></li>
+        <li><span>02</span><h3>Design</h3><p>You see a real concept in 7 days: homepage, colours and content direction. Unlimited tweaks until it feels inescapably you.</p></li>
+        <li><span>03</span><h3>Build &amp; shoot</h3><p>We develop, write, photograph and film. SaaS dashboards, booking flows, reels and ad creative — all under one roof.</p></li>
+        <li><span>04</span><h3>Grow</h3><p>SEO, posting and ads keep compounding. Monthly reports in plain English: what grew, what's next, what it earned.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section tint" id="work">
+    <div class="wrap">
+      <p class="eyebrow">Selected work</p><h2>Proof, not <em>promises</em></h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter portfolio"></div>
+      <div class="work-grid" id="workGrid"></div>
+      <p class="work-note">Concept visuals shown. Your project gets its own shoot day, copy and design system.</p>
+    </div>
+  </section>
+
+  <!-- ESTIMATOR -->
+  <section class="section" id="estimator">
+    <div class="wrap estimator">
+      <div>
+        <p class="eyebrow">Instant estimate</p><h2>What will <em>your</em> project cost?</h2>
+        <p class="lead">Choose your industry, tick what you need, and slide the timeline. Get a realistic range in seconds — no email required.</p>
+        <label class="field"><span>Your industry</span><select id="estIndustry"></select></label>
+        <div class="field"><span>What do you need?</span><div class="chips" id="estServices"></div></div>
+        <label class="field"><span>How fast? <output id="estSpeedOut">Standard — 4–6 weeks</output></span><input type="range" id="estSpeed" min="0" max="2" step="1" value="1"></label>
+        <label class="field"><span>Add monthly growth retainer?</span><select id="estRetainer"><option value="0">No retainer — one-off project</option><option value="499">Essential — SEO + social posting</option><option value="999" selected>Growth — SEO, social, ads &amp; content</option><option value="1999">Dominate — full team, weekly shoots</option></select></label>
+      </div>
+      <aside class="est-card" aria-live="polite">
+        <p class="est-label">Your estimated investment</p>
+        <p class="est-price" id="estPrice">—</p>
+        <p id="estMonths"></p>
+        <ul id="estBreakdown"></ul>
+        <a class="btn btn-gold btn-block" href="#brief" id="estCta">Lock this scope — get exact quote</a>
+        <p class="fine">Indicative range (±15%). Exact fixed quote after a free discovery call. No surprises, ever.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section tint"><div class="wrap">
+    <p class="eyebrow">Client love</p><h2>Owners say it <em>better</em></h2>
+    <div class="carousel">
+      <blockquote id="tQuote"></blockquote><p class="t-person"><strong id="tName"></strong><span id="tRole"></span></p>
+      <div class="t-nav"><button class="btn btn-ghost" id="tPrev" aria-label="Previous testimonial">←</button><span id="tDots"></span><button class="btn btn-ghost" id="tNext" aria-label="Next testimonial">→</button></div>
+    </div>
+  </div></section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing"><div class="wrap">
+    <p class="eyebrow">Monthly growth plans</p><h2>Pick your <em>pace</em></h2>
+    <p class="lead">One-off projects start from $1,490. Retainers keep your brand compounding long after launch. Pause or cancel anytime.</p>
+    <div class="plan-grid" id="planGrid"></div>
+  </div></section>
+
+  <!-- FAQ -->
+  <section class="section tint" id="faq"><div class="wrap narrow">
+    <p class="eyebrow">Questions</p><h2>Before you <em>ask</em></h2>
+    <div id="faqList"></div>
+  </div></section>
+
+  <!-- BRIEF -->
+  <section class="section" id="brief"><div class="wrap brief">
+    <div>
+      <p class="eyebrow">Start here</p><h2>Tell us the dream.<br>We'll <em>build the plan.</em></h2>
+      <ul class="brief-perks"><li>Free discovery call + fixed quote in 48 hours</li><li>First design concept within 7 days</li><li>Reply within one business day</li></ul>
+      <div class="contact-cards">
+        <a href="mailto:hello@oryxen.studio"><span>Email us</span><strong>hello@oryxen.studio</strong></a>
+        <a href="tel:+15550100123"><span>Call / WhatsApp</span><strong>+1 (555) 010-0123</strong></a>
+      </div>
+      <p class="fine">Prefer email? Your brief summary can be sent straight from the success screen.</p>
+    </div>
+    <form id="briefForm" novalidate>
+      <h3>Project brief</h3>
+      <label class="field"><span>Your name *</span><input name="name" required autocomplete="name" placeholder="Aarav Shah"></label>
+      <label class="field"><span>Email *</span><input name="email" type="email" required autocomplete="email" placeholder="you@company.com"></label>
+      <label class="field"><span>Business / industry *</span><select name="industry" id="briefIndustry" required></select></label>
+      <div class="field"><span>I need… (tap all that apply)</span><div class="chips" id="briefServices"></div></div>
+      <label class="field"><span>Budget range</span><select name="budget"><option>Under $2,500</option><option selected>$2,500 – $7,500</option><option>$7,500 – $25,000</option><option>$25,000+</option><option>Monthly retainer focus</option></select></label>
+      <label class="field"><span>What does success look like? *</span><textarea name="message" required rows="4" placeholder="More bookings, a SaaS launch in March, jewellery orders from Instagram…"></textarea></label>
+      <p class="form-error" id="formError" role="alert" hidden></p>
+      <button class="btn btn-gold btn-lg btn-block" type="submit">Send my brief — it's free</button>
+      <p class="fine">Saved privately in this browser. No spam, no obligation.</p>
+    </form>
+    <div class="brief-success" id="briefSuccess" hidden tabindex="-1">
+      <p class="success-icon" aria-hidden="true">✓</p><h3>Brief received, <span id="succName"></span>!</h3>
+      <p id="succText"></p><p>Your reference: <strong id="succRef"></strong></p>
+      <div class="succ-actions"><a class="btn btn-gold" id="succMail" href="#">Send via email app</a><button class="btn btn-ghost" id="succCopy" type="button">Copy summary</button><button class="btn btn-ghost" id="succAgain" type="button">New brief</button></div>
+      <p class="fine" id="copyMsg" aria-live="polite"></p>
+    </div>
+  </div></section>
+</main>
+
+<footer class="footer"><div class="wrap foot">
+  <div><a class="logo" href="#top"><span class="logo-mark"><svg viewBox="0 0 64 64"><path d="M18 50C24 34 30 18 44 10c-4 12-10 24-18 34" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="30" cy="38" r="4" fill="#7C6CFF"/></svg></span><span><strong>ORYXEN</strong><small>STUDIOS</small></span></a>
+  <p>SaaS · Websites · SEO · Marketing · Video · Social — built beautifully, grown relentlessly.</p></div>
+  <nav aria-label="Footer"><a href="#industries">Industries</a><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#brief">Contact</a></nav>
+  <div><p id="year"></p><p><a href="#">Instagram</a> · <a href="#">LinkedIn</a> · <a href="#">YouTube</a></p></div>
+</div></footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
